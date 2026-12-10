@@ -1,0 +1,6 @@
+{
+  "name": "Text Hangman",
+  "description": "Ultimate Hangman — an advanced animated word guessing game with 100+ words, 9 categories, difficulty modes, hints, sound effects, achievements, and local leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
